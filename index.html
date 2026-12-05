@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roller Coaster Escalation Across Decades</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>How Roller Coasters Escalated Across Decades</h1>
+      <p class="subtitle">Speed, height, and inversions over time—and which era marked the biggest leap</p>
+    </header>
+
+    <div class="controls" role="group" aria-label="Metric options">
+      <button class="metric-btn active" data-metric="speed">Top Speed (mph)</button>
+      <button class="metric-btn" data-metric="height">Max Height (ft)</button>
+      <button class="metric-btn" data-metric="inversions">Inversions</button>
+    </div>
+
+    <div class="controls" role="group" aria-label="Track type filter">
+      <button class="type-btn active" data-type="All">All Coasters</button>
+      <button class="type-btn" data-type="Steel">Steel</button>
+      <button class="type-btn" data-type="Wood">Wood</button>
+    </div>
+
+    <div id="chart"></div>
+    <div id="tooltip" class="tooltip" hidden></div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
