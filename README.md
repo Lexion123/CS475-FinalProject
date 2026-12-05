@@ -3,7 +3,7 @@
 An interactive D3.js v7 visualization examining how global roller coaster top speeds, maximum heights, and inversion counts have escalated across decades, highlighting the era with the largest peak jump.
 
 ## Live Demo
-- Hosted at: `<paste your GitHub Pages URL here>`
+- Hosted at: `[<paste your GitHub Pages URL here>](https://lexion123.github.io/CS475-FinalProject/)`
 
 ## Project Structure
 - `index.html` — Page layout, interactive metric toggles, and track-type filter controls
