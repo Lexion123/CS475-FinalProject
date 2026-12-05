@@ -1,4 +1,4 @@
-const CSV_PATH = "./roller coaster dataset/rollercoaster_clean.csv";
+const CSV_PATH = "./rollercoaster_clean.csv";
 
 const margin = { top: 30, right: 155, bottom: 40, left: 68 };
 const totalWidth = 940;
